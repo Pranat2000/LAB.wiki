@@ -1,1 +1,1 @@
-**Welcome to the group of integrated photonics**. We are passionate about developing new devices for various application such as optical communication, optical waveguides.
+**Welcome to the group of integrated photonics**. We are passionate about developing new devices for various application such as optical communication, microwave photonics,etc.
