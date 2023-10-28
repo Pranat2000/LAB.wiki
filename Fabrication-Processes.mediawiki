@@ -6,4 +6,3 @@ After the cleaning thermal oxidation is done to create a protective film of sili
 For selective doping or a desired pattern, we do optical lithography. which proceeds with developing.
 4. **Deposition**
 If our process requires any deposition of other materials, we do it by physical or chemical deposition methods as per the requirements.
-oK OK OK
